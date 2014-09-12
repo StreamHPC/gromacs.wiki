@@ -7,7 +7,7 @@
 * OpenCL version: 1.1 for a start.<br />
 Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.
 
-=Setup the Project=
+=Project Setup=
 Checkout from https://github.com/StreamComputing/gromacs.<br />
 The code here is a forked version of Gromacs 5.1.<br />
 The main branch is master.<br />
