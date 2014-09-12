@@ -1,0 +1,24 @@
+=Goals=
+* Port GROMACS to OpenCL
+* Make the code faster in general
+=Version Details=
+* GROMACS version: 5.1. This is a cleaned-up code according to GROMACS
+* OpenCL version: 1.1 for a start.<br />
+Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.
+=Setup the Project=
+Checkout from https://github.com/StreamComputing/gromacs.<br />
+The code here is a forked version of Gromacs 5.1.<br />
+The main branch is master.<br />
+The working branch is asc.<br />
+Check GROMACS website for how to build the project.<br />
+Running GROMACS requires several input files. Such files can be found here: http://www.mmnt.net/db/0/0/ftp.gromacs.org/pub/benchmarks.  
+
+Here is an example:
+* Get archive gmxbench-3.0.tar.gz from the link above
+* Copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the folder containing gmx.exe
+* Run the following commands:
+** gmx grompp
+** gmx mdrun
+* Observations:
+** No input filename is specified when running gmx, as the actual input files have the default names
+** No pdb file is present or used, so the first stages are skipped (gmx pdb2gmx)
