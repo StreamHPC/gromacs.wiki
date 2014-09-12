@@ -27,7 +27,13 @@ Here is an example:
 
 =Planning=
 ==Phase 1 - Basic OpenCL functional version==
-
+===OpenCL support for the device side===
+Porting the existing CUDA kernels to OpenCL.
+===OpenCL support for the host side===
+Add support on the host side for handling OpenCL devices and for managing OpenCL kernels.
+===OpenCL support for the entire project===
+Update the configuration files to build for OpenCL.
+Add any necessary flags to switch between CUDA and OpenCL.
 ==Phase 2 - Finalize the internal architecture==
 
 ==Phase 3 - Optimize the existing OpenCL kernels==
