@@ -32,6 +32,6 @@ Here is an example:
 
 ==Phase 3 - Optimize the existing OpenCL kernels==
 
-==Phase 4 - Research slow code that hasn't been ported to GPU===
+==Phase 4 - Research slow code that hasn't been ported to GPU==
 
 ==Phase 5 - Enable multi-GPU==
