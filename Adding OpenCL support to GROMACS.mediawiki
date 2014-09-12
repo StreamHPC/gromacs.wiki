@@ -1,10 +1,12 @@
 =Goals=
 * Port GROMACS to OpenCL
 * Make the code faster in general
+
 =Version Details=
 * GROMACS version: 5.1. This is a cleaned-up code according to GROMACS
 * OpenCL version: 1.1 for a start.<br />
 Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.
+
 =Setup the Project=
 Checkout from https://github.com/StreamComputing/gromacs.<br />
 The code here is a forked version of Gromacs 5.1.<br />
@@ -22,5 +24,14 @@ Here is an example:
 * Observations:
 ** No input filename is specified when running gmx, as the actual input files have the default names
 ** No pdb file is present or used, so the first stages are skipped (gmx pdb2gmx)
+
 =Planning=
-[[Planning]]
+==Phase 1 - Basic OpenCL functional version==
+
+==Phase 2 - Finalize the internal architecture==
+
+==Phase 3 - Optimize the existing OpenCL kernels==
+
+==Phase 4 - Research slow code that hasn't been ported to GPU===
+
+==Phase 5 - Enable multi-GPU==
