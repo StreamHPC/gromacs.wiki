@@ -32,10 +32,14 @@ Porting the existing CUDA kernels to OpenCL. This includes:
 * Separating the device code from the host code
 * Updating the data types to OpenCL
 * Finding and fixing CUDA specific features which are not available in OpenCL 1.1
-* Generate kernel names in a similar manner to how they are generated for CUDA
+* Generating kernel names in a similar manner to how they are generated for CUDA
 
 ===OpenCL support for the host side===
 Add support on the host side for handling OpenCL devices and for managing OpenCL kernels.
+* OpenCL platforms and devices: detection, initialization
+* OpenCL programs: creation, building, running
+* Adding data structures for storing information about OpenCL devices - similar to how it is implemented for CUDA
+* Setup all the needed elements to be able to run programs on OpenCL devices
 ===OpenCL support for the entire project===
 Update the configuration files to build for OpenCL.
 Add any necessary flags to switch between CUDA and OpenCL.
