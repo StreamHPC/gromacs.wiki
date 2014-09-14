@@ -27,14 +27,17 @@ Here is an example:
 
 =Planning=
 ==Phase 1 - Basic OpenCL functional version==
-===OpenCL support for the device side===
+===1.1 - OpenCL support for the device side===
+
+::<i>For details on the current status see [[progress for device side]]</i>
+
 Porting the existing CUDA kernels to OpenCL. This includes:
 * Separating the device code from the host code
 * Updating the data types to OpenCL
 * Finding and fixing CUDA specific features which are not available in OpenCL 1.1
 * Generating kernel names in a similar manner to how they are generated for CUDA
 
-===OpenCL support for the host side===
+===1.2 - OpenCL support for the host side=== 
 Add support on the host side for handling OpenCL devices and for managing OpenCL kernels.
 * OpenCL platforms and devices: detection, initialization
 * OpenCL programs: creation, building, running
