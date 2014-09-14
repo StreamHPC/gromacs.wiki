@@ -2,7 +2,7 @@
 !colspan="4"| Progress Status - Phase 1
 |-
 | colspan="3" style="width: 30%; background-color: orange;" | A1.1 Identification of parts related to GPU
-|100%
+|80%
 |-
 |colspan="3" |A1.2 Porting host code to OpenCL
 |60%
@@ -13,19 +13,19 @@
 |-
 |
 |colspan="2"|T1.2.2 Choosing the target device
-|100%
+|90%
 |-
 |
 |colspan="2"|T1.2.3 Adding/changing structures
-|100%
+|70%
 |-
 |
 |colspan="2"|T1.2.4 Setup code
-|0%
+|80%
 |-
 |
 |colspan="2"|T1.2.5. Actual execution
-|0%
+|80%
 |-
 |colspan="3"| A1.3 Porting device code to OpenCL
 |80%
