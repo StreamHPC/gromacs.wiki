@@ -5,7 +5,7 @@
 |80%
 |-
 |colspan="3" |A1.2 Porting host code to OpenCL
-|60%
+|84%
 |-
 |
 |colspan="2"|T1.2.1 Initialization
@@ -28,7 +28,7 @@
 |80%
 |-
 |colspan="3"| A1.3 Porting device code to OpenCL
-|80%
+|94%
 |-
 |
 |colspan="2"|T1.3.1 Separation of CUDA host/device code
@@ -36,22 +36,22 @@
 |-
 |
 |colspan="2"|T1.3.2 Translation from CUDA to OpenCL
-|0%
+|87%
 |-
 |
 |
 |ST1.3.2.1 Basic compilable form
-|0%
+|100%
 |-
 |
 |
 |ST1.3.2.2 Data exchange format
-|0%
+|90%
 |-
 |
 |
 |ST1.3.2.3 Finalizing implementation
-|0%
+|70%
 |-
 |colspan="3" |A1.4 Miscellaneous
 |60%
