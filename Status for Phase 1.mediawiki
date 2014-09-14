@@ -1,0 +1,82 @@
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="4"| Progress Status - Phase 1
+|-
+| colspan="3" style="width: 30%; background-color: orange;" | A1.1 Identification of parts related to GPU
+|100%
+|-
+|colspan="3" |A1.2 Porting host code to OpenCL
+|60%
+|-
+|
+|colspan="2"|T1.2.1 Initialization
+|100%
+|-
+|
+|colspan="2"|T1.2.2 Choosing the target device
+|100%
+|-
+|
+|colspan="2"|T1.2.3 Adding/changing structures
+|100%
+|-
+|
+|colspan="2"|T1.2.4 Setup code
+|0%
+|-
+|
+|colspan="2"|T1.2.5. Actual execution
+|0%
+|-
+|colspan="3"| A1.3 Porting divice code to OpenCL
+|80%
+|-
+|
+|colspan="2"|T1.3.1 Separation of Cuda host/device code
+|100%
+|-
+|
+|colspan="2"|T1.3.2 Translation from Cuda to OpenCL
+|0%
+|-
+|
+|
+|ST1.3.2.1 Basic compilable form
+|0%
+|-
+|
+|
+|ST1.3.2.2 Data exchange format
+|0%
+|-
+|
+|
+|ST1.3.2.3 Finalizing implementation
+|0%
+|-
+|colspan="3" |A1.4 Miscellaneous
+|60%
+|-
+|
+|colspan="2"|T1.4.1 Changing build scripts
+|100%
+|-
+|
+|colspan="2"|T1.4.2 Adding stuff to switch between Cuda and OpenCL
+|100%
+|-
+|colspan="3" |A1.5 Verifying implementation
+|60%
+|-
+|
+|colspan="2"|T1.5.1 Checking initial implementation
+|100%
+|-
+|
+|colspan="2"|T1.5.2 Validating consistency between Cuda and OpenCL
+|100%
+|-
+|
+|colspan="2"|T1.5.3 Testing on multiple platforms
+|100%
+|-
+|}
