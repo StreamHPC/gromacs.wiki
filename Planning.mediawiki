@@ -1,0 +1,59 @@
+==Phase 1==
+::<i>Goal: To have a working OpenCL version</i>
+::[[Status for Phase 1]]
+List with activities for Phase 1:
+====A1.1 Identification of parts that are related to GPU (host and device)====
+::<i>For A1.1 log see [[A1.1 log]]</i>
+====A1.2 Porting host code to OpenCL====
+::<i>For A1.2 log see [[A1.2 log]]</i>
+Task list:
+* T1.2.1 Initialisation - detection of available OpenCL platforms and their setup
+* T1.2.2 Choosing the target device
+* T1.2.3 Adding structures or modifying existing ones to accommodate OpenCL execution*
+* T1.2.4 Setup code for the execution of an OpenCL kernel
+* T1.2.5 Actual execution of OpenCL code
+====A1.3 Porting device code to OpenCL====
+::<i>For A1.3 log see [[A1.3 log]]</i>
+Task list:
+* T1.3.1 Separation of CUDA host/device code
+* T1.3.2 Translation of device code from CUDA to OpenCL
+** ST1.3.2.1 Achieving a basic compilable form of the actual kernel code
+** ST1.3.2.2 Adapting the data exchange format between host and device
+** ST1.3.2.3 Finalising implementation in a fully functional form 
+====A1.4 Miscellaneous====
+::<i>For A1.4 log see [[A1.4 log]]</i>
+Task list:
+* T1.4.1 Changing build scripts to accommodate the new code and all OpenCL dependencies
+* T1.4.2 Adding necessary flags for switching between CUDA and OpenCL
+====A1.5 Testing implementation====
+::<i>For A1.5 log see [[A1.5 log]]</i>
+Task list:
+* T1.5.1 Checking that the changes do not affect the functionality of the initial implementation
+* T1.5.2 Validating the consistency between OpenCL and CUDA code
+* T1.5.3 Testing on multiple platforms
+==Phase 2==
+::<i>Goal: To optimize the existing OpenCL kernels</i>
+::[[Status for Phase 2]]
+List with activities for Phase 2:
+====A2.1 Identification of the most common usage scenarios====
+::<i>For A2.1 log see [[A2.1 log]]</i>
+====A2.2 Measurement of baseline execution times for CPU, Nvidia GPU (CUDA & OpenCL) and AMD====
+::<i>For A2.2 log see [[A2.2 log]]</i>
+====A2.3 Generic optimizations====
+::<i>For A2.3 log see [[A2.3 log]]</i>
+====A2.4 Nvidia-specific optimisation to bring the OpenCL performance up to the level of the CUDA implementation====
+::<i>For A2.4 log see [[A2.4 log]]</i>
+====A2.5 AMD-specific optimisation (GCN)====
+::<i>For A2.5 log see [[A2.5 log]]</i>
+==Phase 3==
+::<i>Goal: To finalize the internal architecture</i>
+::[[Status for Phase 3]]
+List with activities for Phase 3:
+==Phase 4==
+::<i>Goal: To identify slow computations that can benefit from GPU execution</i>
+::[[Status for Phase 4]]
+List with activities for Phase 4:
+==Phase 5==
+::<i>Goal: To enable multi-GPU execution</i>
+::[[Status for Phase 5]]
+List with activities for Phase 5:
