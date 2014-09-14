@@ -27,7 +27,7 @@
 |colspan="2"|T1.2.5. Actual execution
 |0%
 |-
-|colspan="3"| A1.3 Porting divice code to OpenCL
+|colspan="3"| A1.3 Porting device code to OpenCL
 |80%
 |-
 |
@@ -64,7 +64,7 @@
 |colspan="2"|T1.4.2 Adding stuff to switch between CUDA and OpenCL
 |100%
 |-
-|colspan="3" |A1.5 Verifying implementation
+|colspan="3" |A1.5 Testing implementation
 |60%
 |-
 |
