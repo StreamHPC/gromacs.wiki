@@ -26,7 +26,9 @@ Here is an example:
 ** No pdb file is present or used, so the first stages are skipped (gmx pdb2gmx)
 
 =Planning=
-==Phase 1 - Basic OpenCL functional version==
+==Phase 1==
+::<i>Goal: Basic OpenCL functional version</i>
+::[[Status for Phase 1]]
 ===1.1 - OpenCL support for the device side===
 
 ::<i>For details on the current status see [[progress for device side]]</i>
