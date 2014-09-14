@@ -77,6 +77,6 @@
 |-
 |
 |colspan="2"|T1.5.3 Testing on multiple platforms
-|100%
+|0%
 |-
 |}
