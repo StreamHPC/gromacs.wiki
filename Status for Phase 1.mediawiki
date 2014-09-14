@@ -54,7 +54,7 @@
 |70%
 |-
 |colspan="3" |<b>A1.4 Miscellaneous</b>
-|<b>60%</b>
+|<b>90%</b>
 |-
 |
 |colspan="2"|T1.4.1 Changing build scripts
@@ -64,16 +64,16 @@
 |colspan="2"|T1.4.2 Adding stuff to switch between CUDA and OpenCL
 |90%
 |-
-|colspan="3" |A1.5 Testing implementation
-|0%
+|colspan="3" |<b>A1.5 Testing implementation</b>
+|<b>0%</b>
 |-
 |
 |colspan="2"|T1.5.1 Checking initial implementation
-|100%
+|0%
 |-
 |
 |colspan="2"|T1.5.2 Validating consistency between CUDA and OpenCL
-|100%
+|0%
 |-
 |
 |colspan="2"|T1.5.3 Testing on multiple platforms
