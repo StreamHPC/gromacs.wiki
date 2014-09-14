@@ -31,11 +31,11 @@
 |80%
 |-
 |
-|colspan="2"|T1.3.1 Separation of Cuda host/device code
+|colspan="2"|T1.3.1 Separation of CUDA host/device code
 |100%
 |-
 |
-|colspan="2"|T1.3.2 Translation from Cuda to OpenCL
+|colspan="2"|T1.3.2 Translation from CUDA to OpenCL
 |0%
 |-
 |
@@ -61,7 +61,7 @@
 |100%
 |-
 |
-|colspan="2"|T1.4.2 Adding stuff to switch between Cuda and OpenCL
+|colspan="2"|T1.4.2 Adding stuff to switch between CUDA and OpenCL
 |100%
 |-
 |colspan="3" |A1.5 Verifying implementation
@@ -72,7 +72,7 @@
 |100%
 |-
 |
-|colspan="2"|T1.5.2 Validating consistency between Cuda and OpenCL
+|colspan="2"|T1.5.2 Validating consistency between CUDA and OpenCL
 |100%
 |-
 |
