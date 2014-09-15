@@ -53,7 +53,7 @@
 |ST1.3.2.3 Finalizing implementation
 |70%
 |-
-|colspan="3" |<b>A1.4 Miscellaneous</b>
+|colspan="3" |<b>A1.4 Project setup for OpenCL</b>
 |<b>90%</b>
 |-
 |
@@ -62,6 +62,10 @@
 |-
 |
 |colspan="2"|T1.4.2 Adding stuff to switch between CUDA and OpenCL
+|90%
+|-
+|
+|colspan="2"|T1.4.3 Functional OpenCL version on non-NVIDIA GPUs
 |90%
 |-
 |colspan="3" |<b>A1.5 Testing implementation</b>
