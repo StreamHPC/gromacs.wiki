@@ -20,11 +20,12 @@ Task list:
 ** ST1.3.2.1 Achieving a basic compilable form of the actual kernel code
 ** ST1.3.2.2 Adapting the data exchange format between host and device
 ** ST1.3.2.3 Finalising implementation in a fully functional form 
-====A1.4 Miscellaneous====
+====A1.4 Entire project setup for OpenCL====
 ::<i>For A1.4 log see [[A1.4 log]]</i>
 Task list:
 * T1.4.1 Changing build scripts to accommodate the new code and all OpenCL dependencies
 * T1.4.2 Adding necessary flags for switching between CUDA and OpenCL
+* T1.4.3 Functional OpenCL version on non-NVIDIA GPUs
 ====A1.5 Testing implementation====
 ::<i>For A1.5 log see [[A1.5 log]]</i>
 Task list:
