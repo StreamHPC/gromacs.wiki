@@ -1,0 +1,17 @@
+===<i>Status: in progress</i>===
+; Structures passed as OpenCL kernel parameters cannot have fields of type pointer (OpenCL objects)
+As a consequence, the data structures used for passing the input parameters to CUDA kernels cannot be used in a similar way for the OpenCL kernels. These data structures are:
+* cu_atomdata_t / ocl_atomdata_t
+* cu_nbparam_t / ocl_nbparam_t
+* cu_plist_t / ocl_plist_t  
+Current approach:
+* the OpenCL kernel will have one parameter for each pointer field in the above mentioned structures
+* a new data structure has been defined for each of the three mentioned above by stripping away all pointer fields
+* the OpenCL kernel will have three more parameters corresponding to the newly defined data structures
+* there will be one single place where the translation from the larger to the smaller data structures will take place
+
+; 1D textures not supported in OpenCL 1.1
+1D textures have been implemented by using 2D textures (images) with one single line
+
+; OpenCL kernel parameters of type Image2D cannot be NULL
+In the CUDA implementation, fields of type texture were initialized and used depending on the context. In OpenCL, 2D texture cannot be left NULL. Consequently, the host code has been modified to always initializes the 2D images.
