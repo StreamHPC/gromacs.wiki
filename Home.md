@@ -1,1 +1,1 @@
-[[GROMACS GPU Acceleration using OpenCL]]
+[[GROMACS GPU ACCELERATION USING OPENCL]]
