@@ -25,5 +25,15 @@ Here is an example:
 ** No input filename is specified when running gmx, as the actual input files have the default names
 ** No pdb file is present or used, so the first stages are skipped (gmx pdb2gmx)
 
+To build and test run the OpenCL development build:
+* switch to asc branch
+* mkdir build; cd build
+* cmake .. -DGMX_GPU=on -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=off
+* make
+* if you do not with to install gromacs, but just wish to give it a try from the build folder you need to provide the path to the OpenCL kernels like below: 
+ export OCL_FILE_PATH=/path-to-gromacs/src/gromacs/mdlib/nbnxn_ocl/nbnxn_ocl_kernel_nvidia.clh
+
+* ./mdrun-test
+
 =Planning=
 Project planning is available here: [[Planning]]
