@@ -15,3 +15,9 @@ Current approach:
 
 ; OpenCL kernel parameters of type Image2D cannot be NULL
 In the CUDA implementation, fields of type texture were initialized and used depending on the context. In OpenCL, 2D texture cannot be left NULL. Consequently, the host code has been modified to always initializes the 2D images.
+
+; clBuildProgram for NVIDIA GPUs
+Building the program can appear to take less time for NVIDIA GPUs because of caching.
+However, the caching does not work correctly, as the re-build is not triggered when changing anything from any of the files included by the main .cl source file.
+To disable the caching add CUDA_CACHE_DISABLE system variable and set it to 1
+
