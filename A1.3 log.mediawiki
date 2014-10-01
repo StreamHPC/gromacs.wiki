@@ -1,1 +1,7 @@
 ===<i>Status: in progress</i>===
+; CUDA warp shuffle functions
+The CUDA kernels use CUDA specific warp shuffle functions (see __shfl_down calls and ***_warp_shfl functions).
+The code also provides and alternative implementation in case REDUCE_SHUFFLE is not defined.
+The OpenCL kernels are using this alternative implementation.
+
+; CUDA warp vote functions
