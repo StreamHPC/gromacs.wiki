@@ -1,7 +1,19 @@
 ===<i>Status: in progress</i>===
+; static storage class specifier
+static specifier is not supported in OpenCL 1.1, so it has been removed from the OpenCL device code. See chapter 6.8, point g.
+However it is supported in OpenCL 1.2
+
+; variadic macros
+Variadic macros are not supported in OpenCL 1.1. Check chapter 6.8, point e. OpenCL 1.2 does not support them either.
+They have been replaced by macros with a fixed number of parameters.
+
 ; CUDA warp shuffle functions
 The CUDA kernels use CUDA specific warp shuffle functions (see __shfl_down calls and ***_warp_shfl functions).
 The code also provides and alternative implementation in case REDUCE_SHUFFLE is not defined.
 The OpenCL kernels are using this alternative implementation.
 
 ; CUDA warp vote functions
+To be added
+
+; Warp dependent characteristics of the kernel
+See [[#38|https://github.com/StreamComputing/gromacs/issues/38]]
