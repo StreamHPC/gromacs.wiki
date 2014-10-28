@@ -35,5 +35,20 @@ To build and test run the OpenCL development build:
 
 * ./mdrun-test
 
+=Environment parameters=
+Currently, some environment variables exist that help parametrise some aspects of the OpenCL version of Gromacs. They are mostly related to the runtime compilation of OpenCL kernels, but also on the device selection.
+
+*OCL_FORCE_CPU : Force the selection of a CPU device instead of a GPU. This exists only for debugging purposes. Do not expect Gromacs to function properly with this option on, it is solely for the simplicity of stepping in a kernel and see what is happening.
+
+*OCL_FILE_PATH : Is the full path to the top-level kernel (nbnxn_ocl_kernels.cl). Useful when gmx is called from a folder other than the installation/bin folder.
+
+*OCL_NOFASTGEN : Generates and compiles all algorithm flavors, otherwise only the flavor required for the simulation is generated and compiled.
+
+*OCL_DEBUG : Use in conjunction with OCL_FORCE_CPU or with an AMD device. It adds the debug flag to the compiler options (-g).
+
+*OCL_FASTMATH : Adds the option cl-fast-relaxed-math  to the compiler options (in the CUDA version this is enabled by default, it is likely that the same will happen with the OpenCL version soon)
+
+*OCL_NOOPT : Disable optimisations. Adds the option cl-opt-disable to the compiler options.
+
 =Planning=
 Project planning is available here: [[Planning]]
