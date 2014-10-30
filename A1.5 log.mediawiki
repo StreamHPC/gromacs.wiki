@@ -1,1 +1,15 @@
 ===<i>Status: in progress</i>===
+All other regression tests are passed except for the following ones found under the complex subcategory. All in all only 13 of 39 tests under that category fail.
+*nbnxn-free-energy
+*nbnxn-ljpme-geometric
+*nbnxn-ljpme-LB
+*nbnxn-ljpme-LB-geometric
+*nbnxn-vdw-force-switch
+*nbnxn-vdw-potential-switch
+*nbnxn_pme
+*nbnxn_pme_order5
+*nbnxn_pme_order6
+*nbnxn_vsite
+*swap_x
+*swap_y
+*swap_z
