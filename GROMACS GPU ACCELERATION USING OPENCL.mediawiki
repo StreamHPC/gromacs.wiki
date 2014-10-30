@@ -30,8 +30,8 @@ To build and test run the OpenCL development build:
 * mkdir build; cd build
 * cmake .. -DGMX_GPU=on -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=off
 * make
-* if you do not with to install gromacs, but just wish to give it a try from the build folder you need to provide the path to the OpenCL kernels like below: 
- export OCL_FILE_PATH=/path-to-gromacs/src/gromacs/mdlib/nbnxn_ocl/nbnxn_ocl_kernels.cl
+* if you do not with to install gromacs, but just wish to give it a try from the build folder you need to provide the path to the source tree with OpenCL kernels like below: 
+ export OCL_FILE_PATH=/path-to-gromacs/src/
 
 * ./mdrun-test
 
