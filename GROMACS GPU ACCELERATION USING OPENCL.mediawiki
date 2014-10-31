@@ -3,7 +3,7 @@ Project goals:
 * Port GROMACS to OpenCL
 * Make the code faster in general
 
-Version details
+Version details:
 * GROMACS version: 5.1. This is a cleaned-up code according to GROMACS
 * OpenCL version: 1.1 for a start.<br />
 Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.
@@ -38,27 +38,35 @@ adh_cubic
 For more details about file formats go to Gromacs [http://www.gromacs.org/Documentation/File_Formats website].
 
 =Supported OpenCL Devices=
-The current version works with NVIDIA GPUs and GCN based AMD GPUs. Make sure you have the latest drivers installed.
+The current version works with NVIDIA GPUs and GCN based AMD GPUs.
 
-Check also [[Known Limitations]] chapter.
+Make sure that you have the latest drivers installed.
+
+Also check [[Known Limitations]] chapter.
 
 =OpenCL Setup=
-To build and test run the OpenCL development build:
-* switch to asc branch
-* mkdir build; cd build
-* cmake .. -DGMX_GPU=on -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=off
-* make
-* if you do not with to install gromacs, but just wish to give it a try from the build folder you need to provide the path to the source tree with OpenCL kernels like below: 
+====Build Gromacs with OpenCL support enabled====
+To build Gromacs with OpenCL support enabled, an OpenCL SDK must be installed and the following cmake flags must be set:
+* GMX_GPU
+* GMX_USE_OPENCL
+After setting these flags, if an OpenCL implementation has been detected on your system, the following cmake entries will be defined:
+* OPENCL_INCLUDE_DIR - the OpenCL include directory
+* OPENCL_LIBRARY - the OpenCL library directory
+The two paths will be automatically used to configure the project.
+====Run Gromacs with OpenCL accelerations enabled====
+Gromacs loads and builds at runtime the OpenCL kernels. To do so, it needs to know the location of the OpenCL source files.
+
+If you want to run the installed version, the path to the OpenCL files is automatically defined.
+
+If you do not wish to install Gromacs, but run the version built from sources, you need to provide the path to the source tree with the OpenCL kernels like below: 
  export OCL_FILE_PATH=/path-to-gromacs/src/
-
-* ./mdrun-test
-
-=Environment Parameters=
-Currently, some environment variables exist that help parametrise some aspects of the OpenCL version of Gromacs. They are mostly related to the runtime compilation of OpenCL kernels, but also on the device selection.
+====OpenCL Device Selection====
+====Environment Variables For OpenCL====
+Currently, several environment variables exist that help customize some aspects of the OpenCL version of Gromacs. They are mostly related to the runtime compilation of OpenCL kernels, but they are also used on the device selection.
 
 *OCL_FORCE_CPU : Force the selection of a CPU device instead of a GPU. This exists only for debugging purposes. Do not expect Gromacs to function properly with this option on, it is solely for the simplicity of stepping in a kernel and see what is happening.
 
-*OCL_FILE_PATH : Is the full path to the top-level kernel (nbnxn_ocl_kernels.cl). Useful when gmx is called from a folder other than the installation/bin folder.
+*OCL_FILE_PATH : Is the full path to Gromacs src folder. Useful when gmx is called from a folder other than the installation/bin folder.
 
 *OCL_NOFASTGEN : Generates and compiles all algorithm flavors, otherwise only the flavor required for the simulation is generated and compiled.
 
@@ -69,5 +77,6 @@ Currently, some environment variables exist that help parametrise some aspects o
 *OCL_NOOPT : Disable optimisations. Adds the option cl-opt-disable to the compiler options.
 
 =Known Limitations=
+=Tested Configurations=
 =Planning=
 Project planning is available here: [[Planning]]
