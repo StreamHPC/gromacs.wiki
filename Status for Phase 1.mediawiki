@@ -2,10 +2,10 @@
 !colspan="4"| Progress Status - Phase 1
 |-
 | colspan="3" | <b>A1.1 Identification of parts related to GPU</b>
-|<b>80%</b>
+|<b>100%</b>
 |-
 | colspan="3" | <b>A1.2 Porting host code to OpenCL</b>
-|<b>84%</b>
+|<b>100%</b>
 |-
 |
 |colspan="2"|T1.2.1 Initialization
@@ -17,18 +17,18 @@
 |-
 |
 |colspan="2"|T1.2.3 Adding/changing structures
-|70%
+|90%
 |-
 |
 |colspan="2"|T1.2.4 Setup code
-|80%
+|100%
 |-
 |
 |colspan="2"|T1.2.5. Actual execution
-|80%
+|90%
 |-
 |colspan="3"| <b>A1.3 Porting device code to OpenCL</b>
-|<b>94%</b>
+|<b>96%</b>
 |-
 |
 |colspan="2"|T1.3.1 Separation of CUDA host/device code
@@ -36,7 +36,7 @@
 |-
 |
 |colspan="2"|T1.3.2 Translation from CUDA to OpenCL
-|87%
+|93%
 |-
 |
 |
@@ -51,7 +51,7 @@
 |
 |
 |ST1.3.2.3 Finalizing implementation
-|70%
+|90%
 |-
 |colspan="3" |<b>A1.4 Project setup for OpenCL</b>
 |<b>90%</b>
@@ -69,18 +69,18 @@
 |90%
 |-
 |colspan="3" |<b>A1.5 Testing implementation</b>
-|<b>0%</b>
+|<b>66.66%</b>
 |-
 |
 |colspan="2"|T1.5.1 Checking initial implementation
-|0%
+|100%
 |-
 |
 |colspan="2"|T1.5.2 Validating consistency between CUDA and OpenCL
-|0%
+|50%
 |-
 |
 |colspan="2"|T1.5.3 Testing on multiple platforms
-|0%
+|50%
 |-
 |}
