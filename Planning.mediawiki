@@ -28,6 +28,7 @@ Task list:
 * T1.4.3 Functional OpenCL version on non-NVIDIA GPUs
 ====A1.5 Testing implementation====
 ::<i>For A1.5 log see [[A1.5 log]]</i>
+::For testing results go to [[Testing]]
 Task list:
 * T1.5.1 Checking that the changes do not affect the functionality of the initial implementation
 * T1.5.2 Validating the consistency between OpenCL and CUDA code
