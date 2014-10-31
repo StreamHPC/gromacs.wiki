@@ -101,6 +101,8 @@ Currently, several environment variables exist that help customize some aspects 
 ** nbnxn_kernel_ElecEwQSTab_VdwLJ_F_prune_opencl
 
 =Tested Configurations=
+Updated performance results can be found [https://docs.google.com/spreadsheets/d/1ruSG8aCbYJKhIUGXjiLvJ_u-C4hmT_P5xpBspBL3Cqg/edit?usp=sharing here].  
+
 * Tested devices:
 ** NVIDIA GPUs: GeForce GTX 660M, GeForce GTX 750Ti
 ** AMD GPUs: FirePro W5100, HD 7950
