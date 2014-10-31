@@ -59,7 +59,7 @@ Updated performance results can be found [https://docs.google.com/spreadsheets/d
 
 * Tested devices:
 ** NVIDIA GPUs: GeForce GTX 660M, GeForce GTX 750Ti
-** AMD GPUs: FirePro W5100, HD 7950
+** AMD GPUs: FirePro W5100, HD 7950, FirePro W91000, Radeon R7 M260
 * Tested kernels:
 {|
 ! style="text-align:left;"| Kernel
