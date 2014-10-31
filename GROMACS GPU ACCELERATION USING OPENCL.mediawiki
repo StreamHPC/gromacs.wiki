@@ -1,30 +1,48 @@
-=Goals=
+=Overview=
+Project goals:
 * Port GROMACS to OpenCL
 * Make the code faster in general
 
-=Version Details=
+Version details
 * GROMACS version: 5.1. This is a cleaned-up code according to GROMACS
 * OpenCL version: 1.1 for a start.<br />
 Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.
 
-=Project Setup=
+=General Project Setup=
 Checkout from https://github.com/StreamComputing/gromacs.<br />
 The code here is a forked version of Gromacs 5.1.<br />
-The main branch is master.<br />
-The working branch is asc.<br />
-Check GROMACS website for how to build the project.<br />
-Running GROMACS requires several input files. Such files can be found here: http://www.mmnt.net/db/0/0/ftp.gromacs.org/pub/benchmarks.  
+The main branch is [https://github.com/StreamComputing/gromacs/tree/master master].<br />
+The working branch is [https://github.com/StreamComputing/gromacs/tree/scdev scdev].<br />
+Check GROMACS [http://www.gromacs.org/Documentation/Installation_Instructions website] for how to build the project.<br /> 
 
-Here is an example:
-* Get archive gmxbench-3.0.tar.gz from the link above
+Running GROMACS requires several input files. Such files can be found here:
+ftp://ftp.gromacs.org/pub/benchmarks.  
+
+Here are two examples:<br />
+d.poly-ch2
+* Download archive gmxbench-3.0.tar.gz from the link above
 * Copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the folder containing gmx.exe
 * Run the following commands:
 ** gmx grompp
 ** gmx mdrun
-* Observations:
+* Notes:
 ** No input filename is specified when running gmx, as the actual input files have the default names
 ** No pdb file is present or used, so the first stages are skipped (gmx pdb2gmx)
+adh_cubic
+* Download archive ADH_bench_systems.tar.gz from the link above
+* Copy all files from adh_cubic folder to the folder containing gmx.exe
+* Run the following commands:
+** gmx grompp -f rf_verlet.mdp
+** gmx mdrun
 
+For more details about file formats go to Gromacs [http://www.gromacs.org/Documentation/File_Formats website].
+
+=Supported OpenCL Devices=
+The current version works with NVIDIA GPUs and GCN based AMD GPUs. Make sure you have the latest drivers installed.
+
+Check also [[Known Limitations]] chapter.
+
+=OpenCL Setup=
 To build and test run the OpenCL development build:
 * switch to asc branch
 * mkdir build; cd build
@@ -35,7 +53,7 @@ To build and test run the OpenCL development build:
 
 * ./mdrun-test
 
-=Environment parameters=
+=Environment Parameters=
 Currently, some environment variables exist that help parametrise some aspects of the OpenCL version of Gromacs. They are mostly related to the runtime compilation of OpenCL kernels, but also on the device selection.
 
 *OCL_FORCE_CPU : Force the selection of a CPU device instead of a GPU. This exists only for debugging purposes. Do not expect Gromacs to function properly with this option on, it is solely for the simplicity of stepping in a kernel and see what is happening.
@@ -50,5 +68,6 @@ Currently, some environment variables exist that help parametrise some aspects o
 
 *OCL_NOOPT : Disable optimisations. Adds the option cl-opt-disable to the compiler options.
 
+=Known Limitations=
 =Planning=
 Project planning is available here: [[Planning]]
