@@ -1,6 +1,6 @@
 =Known Limitations=
-* Intel CPUs are not supported
-* Intel GPUs are not supported
+* OpenCL kernels are not supported for Intel CPUs
+* OpenCL kernels are not supported for Intel GPUs
 * The current implementation is not compatible with OpenCL devices that are not using warp/wavefronts or for which the warp/wavefront size is not a multiple of 32
 * The following kernels are known to produce incorrect results:
 ** nbnxn_kernel_ElecEwQSTab_VdwLJ_VF_prune_opencl
