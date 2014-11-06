@@ -62,16 +62,6 @@ If you want to run the installed version, the path to the OpenCL files is automa
 If you do not wish to install Gromacs, but run the version built from sources, you need to provide the path to the source tree with the OpenCL kernels like below: 
  export OCL_FILE_PATH=/path-to-gromacs/src/
 <br/>
-<b>Build and test run Gromacs with OpenCL on a Unix system</b><br/>
-To build and test run the OpenCL development build:
-* switch to scdev branch
-* mkdir build; cd build
-* cmake .. -DGMX_GPU=on -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=off
-make
-* if you do not with to install gromacs, but just wish to give it a try from the build folder you need to provide the path to the source tree with OpenCL kernels like below:
- export OCL_FILE_PATH=/path-to-gromacs/src/
-* ./mdrun-test
-<br/>
 <b>OpenCL Device Selection</b><br/>
 The same option used to select a CUDA device can be used to select an OpenCL GPU device: -gpu_id.
 
