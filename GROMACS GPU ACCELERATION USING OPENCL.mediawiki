@@ -17,17 +17,17 @@ Also check [[GROMACS_GPU_ACCELERATION_USING_OPENCL#Known_Limitations|Known Limit
 
 =General Project Setup=
 Checkout from https://github.com/StreamComputing/gromacs.<br />
-The code here is a forked version of Gromacs 5.1.<br />
+The code here is a forked version of Gromacs 5.0.<br />
 The main branch is [https://github.com/StreamComputing/gromacs/tree/master master].<br />
 The working branch is [https://github.com/StreamComputing/gromacs/tree/scdev scdev].<br />
 Check GROMACS [http://www.gromacs.org/Documentation/Installation_Instructions website] for how to build the project.<br /> 
 
-Running GROMACS requires several input files. Such files can be found [ftp://ftp.gromacs.org/pub/benchmarks here].
+After building GROMACS, running a simulation requires several input files. Such sample files can be found [ftp://ftp.gromacs.org/pub/benchmarks here].
 
 Here are two examples:<br />
 d.poly-ch2
 * Download archive gmxbench-3.0.tar.gz from the link above
-* Copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the folder containing gmx.exe
+* Copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the folder containing the gmx binary
 * Run the following commands:
 ** gmx grompp
 ** gmx mdrun
@@ -36,7 +36,7 @@ d.poly-ch2
 ** No pdb file is present or used, so the first stages are skipped (gmx pdb2gmx)
 adh_cubic
 * Download archive ADH_bench_systems.tar.gz from the link above
-* Copy all files from adh_cubic folder to the folder containing gmx.exe
+* Copy all files from adh_cubic folder to the folder containing the gmx binary
 * Run the following commands:
 ** gmx grompp -f rf_verlet.mdp
 ** gmx mdrun
@@ -61,6 +61,16 @@ If you want to run the installed version, the path to the OpenCL files is automa
 
 If you do not wish to install Gromacs, but run the version built from sources, you need to provide the path to the source tree with the OpenCL kernels like below: 
  export OCL_FILE_PATH=/path-to-gromacs/src/
+<br/>
+<b>Build and test run Gromacs with OpenCL on a Unix system</b><br/>
+To build and test run the OpenCL development build:
+* switch to scdev branch
+* mkdir build; cd build
+* cmake .. -DGMX_GPU=on -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=off
+make
+* if you do not with to install gromacs, but just wish to give it a try from the build folder you need to provide the path to the source tree with OpenCL kernels like below:
+ export OCL_FILE_PATH=/path-to-gromacs/src/
+* ./mdrun-test
 <br/>
 <b>OpenCL Device Selection</b><br/>
 The same option used to select a CUDA device can be used to select an OpenCL GPU device: -gpu_id.
