@@ -93,7 +93,20 @@ Currently, several environment variables exist that help customize some aspects 
 *OCL_FASTMATH : Adds the option cl-fast-relaxed-math  to the compiler options (in the CUDA version this is enabled by default, it is likely that the same will happen with the OpenCL version soon)
 
 *OCL_NOOPT : Disable optimisations. Adds the option cl-opt-disable to the compiler options.
-
+<br/>
+<b>Build and run Gromacs with OpenCL on a Unix system</b><br/>
+To build and run the latest OpenCL development build:
+* switch to scdev branch
+* mkdir build
+* cd build
+* cmake .. -DGMX_GPU=on -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Release
+* make
+* provide the path to the source tree with OpenCL kernels:
+ export OCL_FILE_PATH=/path-to-gromacs/src/
+* download archive gmxbench-3.0.tar.gz from ftp://ftp.gromacs.org/pub/benchmarks 
+* copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the build folder
+* ./gmx grompp
+* ./gmx mdrun
 =Known Limitations=
 A list with known limitations can be found [[Testing#Known_Limitations|here]].
 
