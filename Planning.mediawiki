@@ -59,3 +59,14 @@ List with activities for Phase 4:
 ::<i>Goal: To enable multi-GPU execution</i>
 ::[[Status for Phase 5]]
 List with activities for Phase 5:
+====A5.1 Evaluate performance gain for intra-node multi-GPU execution====
+::<i>For A5.1 log see [[A5.1 log]]</i>
+Task list:
+* T5.1.1 Evaluate performance gain for splitting the work currently done by the GPU between several GPUs
+* T5.1.2 Evaluate performance gain for offloading work identified in Phase 4 to another GPU than the one used for non-bonded force calculation
+====A5.2 Identify possible optimizations for multi-node multi-GPU execution====
+::<i>For A5.2 log see [[A5.2 log]]</i>
+====A5.3 Implement intra-node multi-GPU optimizations====
+::<i>For A5.3 log see [[A5.3 log]]</i>
+====A5.4 Implement multi-node multi-GPU optimizations====
+::<i>For A5.4 log see [[A5.4 log]]</i>
