@@ -8,7 +8,8 @@ Current approach:
 * the OpenCL kernel will have one parameter for each pointer field in the above mentioned structures
 * a new data structure has been defined for each of the three mentioned above by stripping away all pointer fields
 * the OpenCL kernel will have three more parameters corresponding to the newly defined data structures
-* there will be one single place where the translation from the larger to the smaller data structures will take place
+* there will be one single place where the translation from the larger to the smaller data structures will take place   
+The restriction exists in OpenCL 1.1 (Chapter 6.8, item p) and OpenCL 1.2 (Chapter 6.9, item p).
 
 ; 1D textures not supported in OpenCL 1.1
 1D textures have been implemented by using 2D textures (images) with one single line
