@@ -23,3 +23,6 @@ See [[#38|https://github.com/StreamComputing/gromacs/issues/38]]
 ; 3 component vector data type size
 For alignment reasons, the size of a 3 component vector data type is the same with the size of a 4 component vector data type. This means that sizeof(float3) = 4 * sizeof(float).
 In order to keep the original data layout, float3* buffers have been changed to float* buffers. See also [[#27|https://github.com/StreamComputing/gromacs/issues/27]]
+
+; Missing atomic_add functions for float data type
+OpenCL does not provide atomic_add functions for float data type. This operation has been implemented using atomic_cmpxchg
