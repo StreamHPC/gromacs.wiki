@@ -93,6 +93,8 @@ Currently, several environment variables exist that help customize some aspects 
 *OCL_FASTMATH : Adds the option cl-fast-relaxed-math  to the compiler options (in the CUDA version this is enabled by default, it is likely that the same will happen with the OpenCL version soon)
 
 *OCL_NOOPT : Disable optimisations. Adds the option cl-opt-disable to the compiler options.
+
+*OCL_NOGENCACHE : Disable caching for OpenCL kernel builds.
 <br/>
 <b>Build and run Gromacs with OpenCL on a Unix system</b><br/>
 To build and run the latest OpenCL development build:
