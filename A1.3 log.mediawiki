@@ -1,4 +1,6 @@
 ===<i>Status: in progress</i>===
+; Device side include headers
+The files containing CUDA kernels are including C standard library headers, as well as many other headers which are only partially needed.
 ; static storage class specifier
 static specifier is not supported in OpenCL 1.1, so it has been removed from the OpenCL device code. See chapter 6.8, point g.
 However it is supported in OpenCL 1.2
