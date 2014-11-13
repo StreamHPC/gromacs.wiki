@@ -19,3 +19,7 @@ warp vote functions are implemented using shared(local) memory. (Search for warp
 
 ; Warp dependent characteristics of the kernel
 See [[#38|https://github.com/StreamComputing/gromacs/issues/38]]
+
+; 3 component vector data type size
+For alignment reasons, the size of a 3 component vector data type is the same with the size of a 4 component vector data type. This means that sizeof(float3) = 4 * sizeof(float).
+In order to keep the original data layout, float3* buffers have been changed to float* buffers. See also [[#27|https://github.com/StreamComputing/gromacs/issues/27]]
