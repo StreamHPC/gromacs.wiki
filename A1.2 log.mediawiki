@@ -17,6 +17,10 @@ See OpenCL 1.1 Specs, Chapter 6.8, item p. The restriction also exists in OpenCL
 ; OpenCL kernel parameters of type Image2D cannot be NULL
 In the CUDA implementation, fields of type texture were initialized and used depending on the context. In OpenCL, 2D texture cannot be left NULL. Consequently, the host code has been modified to always initializes the 2D images.
 
+; Missing memset functions for device buffers
+There is no OpenCL equivalent for cudaMemset function.
+Auxiliary kernels have been added to implement memset functionality.
+
 ; clBuildProgram for NVIDIA GPUs
 Building the program can appear to take less time for NVIDIA GPUs because of caching.
 However, the caching does not work correctly, as the re-build is not triggered when changing anything from any of the files included by the main .cl source file.
