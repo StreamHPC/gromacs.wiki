@@ -103,8 +103,9 @@ To build and run the latest OpenCL development build:
 * make
 * provide the path to the source tree with OpenCL kernels:
  export OCL_FILE_PATH=/path-to-gromacs/src/
+* cd bin
 * download archive gmxbench-3.0.tar.gz from ftp://ftp.gromacs.org/pub/benchmarks 
-* copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the build folder
+* copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the bin folder
 * ./gmx grompp
 * ./gmx mdrun
 =Known Limitations=
