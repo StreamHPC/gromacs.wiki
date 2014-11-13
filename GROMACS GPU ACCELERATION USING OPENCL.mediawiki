@@ -99,7 +99,7 @@ To build and run the latest OpenCL development build:
 * switch to scdev branch
 * mkdir build
 * cd build
-* cmake .. -DGMX_GPU=on -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Release
+* cmake .. -DGMX_GPU=ON -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Release
 * make
 * provide the path to the source tree with OpenCL kernels:
  export OCL_FILE_PATH=/path-to-gromacs/src/
