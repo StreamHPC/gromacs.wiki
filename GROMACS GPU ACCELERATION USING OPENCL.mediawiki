@@ -7,7 +7,7 @@ Version details:
 * GROMACS version: 5.0. This is a cleaned-up code according to GROMACS
 * OpenCL version: 1.1 for a start. Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.  
 
-This project is still under development and no official release has been launched yet. Known problems and limitations can be found [[GROMACS_GPU_ACCELERATION_USING_OPENCL#Known_Limitations|here]]. Please report any bug you encounter by opening a new [https://github.com/StreamComputing/gromacs/issues/new issue ] and label it as "bug".
+This project is still under development and no official release has been launched yet. Known problems and limitations can be found [[GROMACS_GPU_ACCELERATION_USING_OPENCL#Known_Limitations|here]]. Please report any new bug you encounter by opening a new [https://github.com/StreamComputing/gromacs/issues/new issue ] and label it as "bug".
 
 =Supported OpenCL Devices=
 The current version works with NVIDIA GPUs and GCN based AMD GPUs.
@@ -61,6 +61,14 @@ If you want to run the installed version, the path to the OpenCL files is automa
 
 If you do not wish to install Gromacs, but run the version built from sources, you need to provide the path to the source tree with the OpenCL kernels like below: 
  export GMX_OCL_FILE_PATH=/path-to-gromacs/src/
+<br/>
+<b>Caching options for building the kernels</b><br/>
+Building an OpenCL program can take a significant amount of time. NVIDIA implements a mechanism to cache the result of the build. As a consequence, only the first build of the OpenCL kernels will take longer, the following builds will be very fast. AMD drivers, on the other hand, implement no caching and building a program can be very slow. That's why we have started implementing our own caching. Caching for OpenCL kernel builds is by default enabled. To disable it, set GMX_OCL_NOGENCACHE environment variable.
+
+ If you plan to modify the OpenCL kernels, you should disable any caching:
+ * add GMX_OCL_NOGENCACHE environment variable and set it to 1
+ * for NVIDIA cards: add CUDA_CACHE_DISABLE environment variable and set it to 1
+
 <br/>
 <b>OpenCL Device Selection</b><br/>
 The same option used to select a CUDA device can be used to select an OpenCL GPU device: -gpu_id.
