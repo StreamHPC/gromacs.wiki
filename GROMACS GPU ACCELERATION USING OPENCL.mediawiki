@@ -5,8 +5,9 @@ Project goals:
 
 Version details:
 * GROMACS version: 5.0. This is a cleaned-up code according to GROMACS
-* OpenCL version: 1.1 for a start.<br />
-Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.
+* OpenCL version: 1.1 for a start. Using OpenCL 1.1 would also allow running the application on NVIDIA cards and doing performance comparisons between the CUDA and the OpenCL implementation.  
+
+This project is still under development and no official release has been launched yet. Known problems and limitations can be found [[GROMACS_GPU_ACCELERATION_USING_OPENCL#Known_Limitations|here]]. Please report any bug you encounter by opening a new [https://github.com/StreamComputing/gromacs/issues/new issue ] and label it as "bug".
 
 =Supported OpenCL Devices=
 The current version works with NVIDIA GPUs and GCN based AMD GPUs.
