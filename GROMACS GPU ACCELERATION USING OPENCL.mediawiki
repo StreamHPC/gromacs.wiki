@@ -18,8 +18,7 @@ Also check [[GROMACS_GPU_ACCELERATION_USING_OPENCL#Known_Limitations|Known Limit
 =General Project Setup=
 Checkout from https://github.com/StreamComputing/gromacs.<br />
 The code here is a forked version of Gromacs 5.0.<br />
-The main branch is [https://github.com/StreamComputing/gromacs/tree/master master].<br />
-The working branch is [https://github.com/StreamComputing/gromacs/tree/scdev scdev].<br />
+The latest sources can be found here: [https://github.com/StreamComputing/gromacs/tree/master master].<br />
 Check GROMACS [http://www.gromacs.org/Documentation/Installation_Instructions website] for how to build the project.<br /> 
 
 After building GROMACS, running a simulation requires several input files. Such sample files can be found [ftp://ftp.gromacs.org/pub/benchmarks here].
@@ -60,7 +59,7 @@ Gromacs loads and builds at runtime the OpenCL kernels. To do so, it needs to kn
 If you want to run the installed version, the path to the OpenCL files is automatically defined.
 
 If you do not wish to install Gromacs, but run the version built from sources, you need to provide the path to the source tree with the OpenCL kernels like below: 
- export OCL_FILE_PATH=/path-to-gromacs/src/
+ export GMX_OCL_FILE_PATH=/path-to-gromacs/src/
 <br/>
 <b>OpenCL Device Selection</b><br/>
 The same option used to select a CUDA device can be used to select an OpenCL GPU device: -gpu_id.
@@ -82,19 +81,27 @@ For the example below, running mdrun with -gpu_id 1 will select the NVIDIA GPU.
 <b>Environment Variables For OpenCL</b><br/>
 Currently, several environment variables exist that help customize some aspects of the OpenCL version of Gromacs. They are mostly related to the runtime compilation of OpenCL kernels, but they are also used on the device selection.
 
-*OCL_FORCE_CPU : Force the selection of a CPU device instead of a GPU. This exists only for debugging purposes. Do not expect Gromacs to function properly with this option on, it is solely for the simplicity of stepping in a kernel and see what is happening.
+*GMX_OCL_FORCE_CPU : Force the selection of a CPU device instead of a GPU. This exists only for debugging purposes. Do not expect Gromacs to function properly with this option on, it is solely for the simplicity of stepping in a kernel and see what is happening.
 
-*OCL_FILE_PATH : Is the full path to Gromacs src folder. Useful when gmx is called from a folder other than the installation/bin folder.
+*GXM_OCL_FILE_PATH : Is the full path to Gromacs src folder. Useful when gmx is called from a folder other than the installation/bin folder.
 
-*OCL_NOFASTGEN : Generates and compiles all algorithm flavors, otherwise only the flavor required for the simulation is generated and compiled.
+*GMX_OCL_NOFASTGEN : Generates and compiles all algorithm flavors, otherwise only the flavor required for the simulation is generated and compiled.
 
-*OCL_DEBUG : Use in conjunction with OCL_FORCE_CPU or with an AMD device. It adds the debug flag to the compiler options (-g).
+*GMX_OCL_DEBUG : Use in conjunction with OCL_FORCE_CPU or with an AMD device. It adds the debug flag to the compiler options (-g).
 
-*OCL_FASTMATH : Adds the option cl-fast-relaxed-math  to the compiler options (in the CUDA version this is enabled by default, it is likely that the same will happen with the OpenCL version soon)
+*GMX_OCL_FASTMATH : Adds the option cl-fast-relaxed-math  to the compiler options (in the CUDA version this is enabled by default, it is likely that the same will happen with the OpenCL version soon)
 
-*OCL_NOOPT : Disable optimisations. Adds the option cl-opt-disable to the compiler options.
+*GMX_OCL_NOOPT : Disable optimisations. Adds the option cl-opt-disable to the compiler options.
 
-*OCL_NOGENCACHE : Disable caching for OpenCL kernel builds.
+*GMX_OCL_NOGENCACHE : Disable caching for OpenCL kernel builds.
+
+*GMX_OCL_NB_ANA_EWALD : Forces the use of analytical Ewald kernels. Equivalent of CUDA env var GMX_CUDA_NB_ANA_EWALD
+
+*GMX_OCL_NB_TAB_EWALD: Forces the use of tabulated Ewald kernel. Equivalent of CUDA env var GMX_OCL_NB_TAB_EWALD
+
+*GMX_OCL_NB_EWALD_TWINCUT: Forces the use of twin-range cutoff kernel. Equivalent of CUDA env var GMX_CUDA_NB_EWALD_TWINCUT
+
+*GMX_DISABLE_OCL_TIMING: Disables timing for OpenCL operations
 <br/>
 <b>Build and run Gromacs with OpenCL on a Unix system</b><br/>
 To build and run the latest OpenCL development build:
@@ -104,7 +111,7 @@ To build and run the latest OpenCL development build:
 * cmake .. -DGMX_GPU=ON -DGMX_USE_OPENCL=ON -DCMAKE_BUILD_TYPE=Release
 * make
 * provide the path to the source tree with OpenCL kernels:
- export OCL_FILE_PATH=/path-to-gromacs/src/
+ export GMX_OCL_FILE_PATH=/path-to-gromacs/src/
 * cd bin
 * download archive gmxbench-3.0.tar.gz from ftp://ftp.gromacs.org/pub/benchmarks 
 * copy conf.gro, grompp.mdp, topol.top files from d.poly-ch2 to the bin folder
