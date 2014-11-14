@@ -52,6 +52,26 @@
 |adh_cubic_vsites with pme_verlet_vsites.mdp
 |Failed
 |-
+|nbnxn_kernel_ElecEw_VdwLJ_VF_prune_opencl
+|adh_cubic_vsites with pme_verlet_vsites.mdp
+|
+|-
+|nbnxn_kernel_ElecEw_VdwLJ_F_opencl
+|adh_cubic_vsites with pme_verlet_vsites.mdp
+|
+|-
+|nbnxn_kernel_ElecEw_VdwLJ_F_prune_opencl
+|adh_cubic_vsites with pme_verlet_vsites.mdp
+|
+|-
+|nbnxn_kernel_ElecEwTwinCut_VdwLJ_F_prune_opencl
+|adh_cubic_vsites with pme_verlet_vsites.mdp
+|
+|-
+|nbnxn_kernel_ElecEwTwinCut_VdwLJ_F_opencl
+|adh_cubic_vsites with pme_verlet_vsites.mdp
+|
+|-
 |}
 * Input data used for testing - Benchmark data sets available [ftp://ftp.gromacs.org/pub/benchmarks here]
 =Regression Tests=
