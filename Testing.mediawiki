@@ -75,20 +75,9 @@
 |}
 * Input data used for testing - Benchmark data sets available [ftp://ftp.gromacs.org/pub/benchmarks here]
 =Regression Tests=
-All other regression tests are passed except for the following ones found under the complex subcategory. All in all only 13 of 39 tests under that category fail.
-*nbnxn-free-energy
-*nbnxn-ljpme-geometric
+All regression tests are passed except for the following ones found under the complex subcategory. All in all 2 of 40 tests under that category fail.
 *nbnxn-ljpme-LB
-*nbnxn-ljpme-LB-geometric
-*nbnxn-vdw-force-switch
-*nbnxn-vdw-potential-switch
-*nbnxn_pme
-*nbnxn_pme_order5
-*nbnxn_pme_order6
 *nbnxn_vsite
-*swap_x
-*swap_y
-*swap_z
 
 =Performance Results=
 Updated performance results can be found [https://docs.google.com/spreadsheets/d/1ruSG8aCbYJKhIUGXjiLvJ_u-C4hmT_P5xpBspBL3Cqg/edit?usp=sharing here]. 
