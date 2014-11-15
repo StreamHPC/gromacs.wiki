@@ -50,7 +50,7 @@ To build Gromacs with OpenCL support enabled, an OpenCL SDK must be installed an
 * GMX_USE_OPENCL
 After setting these flags, if an OpenCL implementation has been detected on your system, the following cmake entries will be defined:
 * OPENCL_INCLUDE_DIR - the OpenCL include directory
-* OPENCL_LIBRARY - the OpenCL library directory
+* OPENCL_LIBRARY - the OpenCL library
 The two paths will be automatically used to configure the project.    
 <br/>
 <br/>
