@@ -49,6 +49,14 @@ Files containing device code that were ported to OpenCL:
 |nbnxn_ocl_kernel_nvidia.clh
 |-
 |
+|
+|nbnxn_ocl_kernel_amd.clh
+|-
+|
+|
+|nbnxn_ocl_kernel_nowarp.clh
+|-
+|
 |nbnxn_cuda_kernel_utils.cuh
 |nbnxn_ocl_kernel_utils.clh
 |-
