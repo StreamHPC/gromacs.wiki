@@ -1,15 +1,11 @@
 ===<i>Status: in progress</i>===
-Files ported to OpenCL:
+Files containing host code that were ported to OpenCL:
 {|
 |<b>Module</b>
 |<b>File</b>
 |<b>Ported to</b>
 |-
 |gmxlib
-|vectype_ops.cuh
-|vectype_ops.clh
-|-
-|
 |gpu_utils.cu
 |gpu_utils.c
 |-
@@ -30,6 +26,25 @@ Files ported to OpenCL:
 |nbnxn_ocl_data_mgmt.h
 |-
 |
+|nbnxn_cuda_types.h
+|nbnxn_ocl_types.h
+|-
+|legacyheaders/types
+|nbnxn_cuda_types_ext.h
+|nbnxn_ocl_types_ext.h
+|}
+
+Files containing device code that were ported to OpenCL:
+{|
+|<b>Module</b>
+|<b>File</b>
+|<b>Ported to</b>
+|-
+|gmxlib
+|vectype_ops.cuh
+|vectype_ops.clh
+|-
+|mdlib
 |nbnxn_cuda_kernel.cuh
 |nbnxn_ocl_kernel_nvidia.clh
 |-
@@ -41,14 +56,8 @@ Files ported to OpenCL:
 |nbnxn_cuda_kernels.cuh
 |nbnxn_ocl_kernels.clh
 |-
-|
-|nbnxn_cuda_types.h
-|nbnxn_ocl_types.h
-|-
-|legacyheaders/types
-|nbnxn_cuda_types_ext.h
-|nbnxn_ocl_types_ext.h
 |}
+
 
 Files upated for OpenCL:
 {|
