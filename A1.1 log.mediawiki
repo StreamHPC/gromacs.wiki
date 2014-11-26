@@ -7,7 +7,7 @@ Files containing host code that were ported to OpenCL:
 |-
 |gmxlib
 |gpu_utils.cu
-|gpu_utils.c
+|gpu_utils.cpp
 |-
 |mdlib
 |nbnxn_cuda.cu
