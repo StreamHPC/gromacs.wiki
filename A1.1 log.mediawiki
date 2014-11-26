@@ -11,7 +11,7 @@ Files containing host code that were ported to OpenCL:
 |-
 |mdlib
 |nbnxn_cuda.cu
-|nbnxn_ocl.c
+|nbnxn_ocl.cpp
 |-
 |
 |nbnxn_cuda.h
@@ -19,7 +19,7 @@ Files containing host code that were ported to OpenCL:
 |-
 |
 |nbnxn_cuda_data_mgmt.c
-|nbnxn_ocl_data_mgmt.c
+|nbnxn_ocl_data_mgmt.cpp
 |-
 |
 |nbnxn_cuda_data_mgmt.h
