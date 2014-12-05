@@ -63,10 +63,10 @@ If you do not wish to install Gromacs, but run the version built from sources, y
  export GMX_OCL_FILE_PATH=/path-to-gromacs/src/
 <br/>
 <b>Caching options for building the kernels</b><br/>
-Building an OpenCL program can take a significant amount of time. NVIDIA implements a mechanism to cache the result of the build. As a consequence, only the first build of the OpenCL kernels will take longer, the following builds will be very fast. AMD drivers, on the other hand, implement no caching and building a program can be very slow. That's why we have started implementing our own caching. Caching for OpenCL kernel builds is by default enabled. To disable it, set OCL_NOGENCACHE environment variable.
+Building an OpenCL program can take a significant amount of time. NVIDIA implements a mechanism to cache the result of the build. As a consequence, only the first build of the OpenCL kernels will take longer, the following builds will be very fast. AMD drivers, on the other hand, implement no caching and building a program can be very slow. That's why we have started implementing our own caching. Caching for OpenCL kernel builds is by default enabled. To disable it, set GMX_OCL_NOGENCACHE environment variable.
 
  If you plan to modify the OpenCL kernels, you should disable any caching:
- * add OCL_NOGENCACHE environment variable and set it to 1
+ * add GMX_OCL_NOGENCACHE environment variable and set it to 1
  * for NVIDIA cards: add CUDA_CACHE_DISABLE environment variable and set it to 1
 
 <br/>
