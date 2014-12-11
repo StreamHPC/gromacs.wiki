@@ -72,8 +72,8 @@ Building an OpenCL program can take a significant amount of time. NVIDIA impleme
 <br/>
 <b>OpenCL Device Selection</b><br/>
 The same option used to select CUDA devices or to define a mapping of GPUs to
-PP ranks can also be used for OpenCL devices: -gpu_id<br/>
-See the manual for more details about -gpu_id option.
+PP ranks can also be used for OpenCL devices: <i>-gpu_id</i><br/>
+See the manual for more details about <i>-gpu_id</i> option.
 <br/>
 <br/>
 <b>Environment Variables For OpenCL</b><br/>
