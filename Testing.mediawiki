@@ -9,8 +9,8 @@
 
 =Tested Configurations=
 * Tested devices:
-** NVIDIA GPUs: GeForce GTX 660M, GeForce GTX 750Ti
-** AMD GPUs: FirePro W5100, HD 7950, FirePro W91000, Radeon R7 M260
+** NVIDIA GPUs: GeForce GTX 660M, GeForce GTX 750Ti, GeForce GTX 780
+** AMD GPUs: FirePro W5100, HD 7950, FirePro W91000, Radeon R7 M260, R9 290
 * Tested kernels:
 {|
 ! style="text-align:left;"| Kernel
